@@ -18,8 +18,8 @@ h1{font-size:17px;margin:0;font-weight:700}
 #counter{font-size:15px;color:var(--muted)}
 .bar{height:6px;background:var(--panel);border-radius:3px;overflow:hidden;margin-bottom:8px}
 #prog{height:100%;width:0;background:var(--accent);transition:width .2s}
-#stage{flex:1;display:flex;flex-direction:column;min-height:0}
-.card{flex:1;background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:18px;overflow-y:auto;-webkit-overflow-scrolling:touch;cursor:pointer;display:flex;flex-direction:column;touch-action:pan-y}
+#stage{flex:1;display:flex;flex-direction:column;min-height:60vh}
+.card{flex:1;min-height:0;background:var(--panel);border:1px solid var(--border);border-radius:18px;padding:18px;overflow-y:auto;-webkit-overflow-scrolling:touch;cursor:pointer;display:flex;flex-direction:column;touch-action:pan-y}
 .tag{font-size:13px;color:var(--accent);font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px}
 .q{font-size:21px;line-height:1.4;font-weight:600;white-space:pre-wrap}
 ol.opts{list-style:none;padding:0;margin:14px 0 0}
@@ -50,7 +50,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 6px}
 </style>
 <div id="sg-wrap"><h1>Isidro's CompTIA A+ Study Guide</h1>
 <p>89 flash cards with explanations, plus 80 minutes of audio for the road. Works offline.</p>
-<details open><summary>Audio lessons</summary>
+<details><summary>Audio lessons</summary>
 <label>Speed <select id="sg-speed"><option>0.9</option><option selected>1</option><option>1.25</option><option>1.5</option></select></label>
 <div class="sg-track"><div class="sg-tt">Part 1: Questions 1 to 30 <span>27.8 min</span></div><audio id="sg-a1" controls preload="none" src="audio/part1.mp3"></audio></div>
 <div class="sg-track"><div class="sg-tt">Part 2: Questions 31 to 60 <span>29.1 min</span></div><audio id="sg-a2" controls preload="none" src="audio/part2.mp3"></audio></div>
